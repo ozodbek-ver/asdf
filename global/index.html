@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bek OS Official</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#0f172a,#111827,#1e293b);
+      color:white;
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    .navbar{
+      width:100%;
+      padding:20px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(255,255,255,0.1);
+      position:sticky;
+      top:0;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:bold;
+      color:#38bdf8;
+    }
+
+    .menu a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:0.3s;
+    }
+
+    .menu a:hover{
+      color:#38bdf8;
+    }
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:80px 10%;
+      flex-wrap:wrap;
+      gap:40px;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      line-height:1.7;
+      color:#d1d5db;
+      margin-bottom:30px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    button{
+      padding:15px 30px;
+      border:none;
+      border-radius:15px;
+      font-size:17px;
+      cursor:pointer;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .download{
+      background:#38bdf8;
+      color:black;
+    }
+
+    .download:hover{
+      transform:scale(1.05);
+      background:#0ea5e9;
+    }
+
+    .info{
+      background:rgba(255,255,255,0.08);
+      color:white;
+    }
+
+    .info:hover{
+      transform:scale(1.05);
+    }
+
+    .hero-image{
+      flex:1;
+      display:flex;
+      justify-content:center;
+      min-width:300px;
+    }
+
+    .hero-image img{
+      width:350px;
+      border-radius:30px;
+      box-shadow:0 0 40px rgba(56,189,248,0.4);
+      border:3px solid rgba(255,255,255,0.1);
+    }
+
+    .cards{
+      width:100%;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+      padding:50px 10%;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.06);
+      padding:30px;
+      border-radius:25px;
+      transition:0.4s;
+      border:1px solid rgba(255,255,255,0.1);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      background:rgba(255,255,255,0.1);
+    }
+
+    .card h2{
+      margin-bottom:15px;
+      color:#38bdf8;
+    }
+
+    .card p{
+      color:#d1d5db;
+      line-height:1.6;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      margin-top:40px;
+      background:rgba(255,255,255,0.05);
+      color:#9ca3af;
+    }
+
+    @media(max-width:900px){
+      .hero{
+        text-align:center;
+      }
+
+      .buttons{
+        justify-content:center;
+      }
+
+      .hero-text h1{
+        font-size:45px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">Bek OS</div>
+
+    <div class="menu">
+      <a href="#">Bosh sahifa</a>
+      <a href="#">Haqida</a>
+      <a href="#">Yuklash</a>
+      <a href="#">Kontakt</a>
+    </div>
+  </div>
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>Bek OS</h1>
+
+      <p>
+        Zamonaviy, kuchli va futuristik operatsion tizim.
+        Bek OS Windows va macOS uslubidagi mukammal dizayn,
+        tezlik va qulaylikni birlashtiradi.
+      </p>
+
+      <div class="buttons">
+        <button class="download" onclick="downloadFile()">
+          Yuklab olish
+        </button>
+
+        <button class="info" onclick="showInfo()">
+          Ko'proq ma'lumot
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="./photo_5204262364658735000_y.jpg" alt="Creator">
+    </div>
+
+  </section>
+
+  <section class="cards">
+
+    <div class="card">
+      <h2>⚡ Tezlik</h2>
+      <p>
+        Bek OS juda tez ishlaydi va optimizatsiya qilingan.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>⚙ ishlash</h2>
+      <p>
+       Bek os u birinchi ishlab chiqarlan opertion tizmimi va u judham yengil va qulay ishlangan 
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🛡 Xavfsizlik</h2>
+      <p>
+        Kuchli himoya va foydalanuvchi xavfsizligi.
+      </p>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 Bek OS Official Website
+  </footer>
+
+  <script>
+    function showInfo(){
+      alert("Bek OS — yaratuvchsisi ozodbek abduraimov bu loyiha asosan templer os ga oxshashtrigan holatda yartaildi !");
+    }
+
+    function downloadFile(){
+      const text = "Bek OS Official File";
+      const blob = new Blob([text], {type:'text/plain'});
+
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "BekOS.txt";
+      a.click();
+    }
+  </script>
+
+</body>
+</html>
